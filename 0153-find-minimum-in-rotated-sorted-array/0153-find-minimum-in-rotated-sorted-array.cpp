@@ -10,10 +10,6 @@ public:
         while(low <= high){
             int mid = (low + high) / 2;
 
-            if(arr[low] < arr[high]){
-                ans = min(ans, arr[low]);
-                high = mid - 1;
-            }
 
             if(arr[low] <= arr[mid]){
                 ans = min(ans, arr[low]);
