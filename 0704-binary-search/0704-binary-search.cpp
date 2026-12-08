@@ -3,9 +3,9 @@ public:
     int search(vector<int>& arr, int target) {
 
         int n = arr.size();
-        if (n == 1 && arr[0] == target){
-            return 0;
-        }
+        // if (n == 1 && arr[0] == target){
+        //     return 0;
+        // }
         int low = 0;
         int high = n-1;
 
