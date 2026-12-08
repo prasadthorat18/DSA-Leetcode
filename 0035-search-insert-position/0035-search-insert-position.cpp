@@ -7,14 +7,15 @@ public:
         int high = n-1 ;
         int ans = n;
 
-        while(low <= high ){
-            int mid = (low + high) / 2;
+        while(low <= high){
+
+            int mid = ( low + high) / 2;
 
             if(arr[mid] >= x){
                 ans = mid;
-                high = mid - 1 ;
+                high = mid -1;
             }
-            else {
+            else{
                 low = mid + 1;
             }
         }
